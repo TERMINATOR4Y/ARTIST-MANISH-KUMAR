@@ -1,0 +1,72 @@
+.buttons {
+  display: flex;
+  width: clamp(325px, 100%, 2560px);
+  justify-content: space-evenly;
+  height: 10vh;
+  align-items: center;
+  background-color: #ced4da;
+  border-bottom: 1px solid rgb(202, 202, 202);
+}
+
+.rounded-pill:hover {
+  background-color: #f8f9fa;
+  color: #212529;
+  border-radius: 0.5rem;
+}
+
+.rounded-pill {
+  background-color: #ced4da;
+  color: #6c757d;
+}
+
+.main-box{
+  display: flex;
+  height: 90vh;
+  width: 100vw;
+  justify-content: center;
+  align-items: center;
+}
+
+.main{
+  display: flex;
+  height: 70%;
+  width: clamp(500px, 60%, 1100px);
+  align-items: center;
+  align-content: center;
+  gap: 1rem;
+}
+
+.text{
+  text-align: justify;
+}
+
+.my-photo{
+  width: 40%;
+  height: auto;
+  
+  /* border-radius: 50%; */
+}
+
+.color{
+  color: rgb(0, 0, 0);
+}
+
+.fontdiner-swanky-regular {
+  font-family: "Fontdiner Swanky", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.para-photo{
+  padding: 1rem;
+}
+
+@media (max-width: 500px){
+  .main{
+    flex-direction: column;
+  }
+  .my-photo{
+    padding: 1rem;
+    width: 100%;
+  }
+}
