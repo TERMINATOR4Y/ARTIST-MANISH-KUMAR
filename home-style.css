@@ -118,9 +118,9 @@
 
 @media (orientation: landscape){
     .logo-menu-bar{
-        height: 30vh;
+        height: 30dvh;
     }
     .main{
-        height: 100vh;
+        height: 100dvh;
     }
 }
