@@ -119,13 +119,13 @@
 
 @media (orientation: landscape) and (max-height: 500px){
     .logo-menu-bar{
-        height: 40vh;
+        height: 40dvh;
     }
     .main{
         height: auto;
         padding: 1rem;
     }
     .footer{
-        height: 20vh;
+        height: 20dvh;
     }
 }
