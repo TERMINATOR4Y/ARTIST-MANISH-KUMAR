@@ -120,4 +120,7 @@
     .logo-menu-bar{
         height: 30vh;
     }
+    .main{
+        height: 100vh;
+    }
 }
