@@ -1,7 +1,7 @@
 .logo-menu-bar{
     display: flex;
     min-width: 320px;
-    height: 20dvh;
+    height: 20vh;
     justify-content: space-evenly;
     align-items: center;
     background-color: #ade8f4;
@@ -44,7 +44,7 @@
 
 .footer{
     display: flex;
-    height: 10dvh;
+    height: 10vh;
     width: 100%;
     background-color: #4a525a;
     justify-content: space-evenly;
@@ -98,6 +98,7 @@
 @media (max-width:900px){
     .main{
         flex-direction: column;
+        padding-bottom: 1rem;
     }
     .dragon{
         width: min(80%, 400px);
@@ -112,18 +113,19 @@
 
 @media (max-width:460px){
     .dragon{
-        width: 95%;
+        width: 85%;
     }
 }
 
-@media (orientation: landscape){
+@media (orientation: landscape) and (max-height: 500px){
     .logo-menu-bar{
-        height: 30dvh;
+        height: 40vh;
     }
     .main{
-        height: 100dvh;
+        height: auto;
+        padding: 1rem;
     }
     .footer{
-        height: 20dvh;
+        height: 20vh;
     }
 }
