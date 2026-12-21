@@ -116,3 +116,8 @@
     }
 }
 
+@media (orientation: landscape){
+    .logo-menu-bar{
+        height: 30vh;
+    }
+}
