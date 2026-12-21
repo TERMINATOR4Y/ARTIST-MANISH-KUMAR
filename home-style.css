@@ -1,7 +1,7 @@
 .logo-menu-bar{
     display: flex;
     min-width: 320px;
-    height: 20vh;
+    height: 20dvh;
     justify-content: space-evenly;
     align-items: center;
     background-color: #ade8f4;
