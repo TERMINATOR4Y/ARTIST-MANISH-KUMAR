@@ -32,19 +32,20 @@
 .outer-box{
   display: flex;
   width: 100%;
-  height: auto;
+  height: 70dvh;
   align-items: center;
   justify-content: center;
+  padding-bottom: 1rem;
 }
 
 .inner-box{
   display: grid;
   grid-template-rows: repeat(2, 1fr);
   grid-template-columns: repeat(2, 1fr);
-  height: auto;
+  height: 100%;
   width: clamp(480px, 60%, 1000px);
   grid-gap: 1rem;
-  
+  padding: 1rem;
 }
 
 .boxes{
@@ -52,6 +53,7 @@
   flex-direction: column;
   background-color: #ced4da;
   justify-content: center;
+  padding: 1rem;
 }
 
 a{
@@ -76,5 +78,8 @@ a{
     }
     .inner-box{
         padding: 0.5rem;
+    }
+    .outer-box{
+      height: auto;
     }
 }
