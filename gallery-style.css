@@ -26,6 +26,7 @@
   width: clamp(325px, 100%, 2560px);
   justify-content: space-evenly;
   height: 10vh;
+  height: 10dvh;
   justify-content: space-evenly;
   align-items: center;
   background-color: #ced4da;
@@ -125,4 +126,10 @@
   .hc-dim__card:hover {
     transform: translateY(-4px);
   }
+}
+
+@media (orientation: landscape) and (max-height: 500px){
+    .buttons{
+        height: 20dvh;
+    }
 }
