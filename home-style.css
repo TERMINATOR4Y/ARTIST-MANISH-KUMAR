@@ -4,7 +4,7 @@
     height: 20vh;
     justify-content: space-evenly;
     align-items: center;
-    background-color: #ade8f4;
+    background-color: #a6e1fa;
 }
 
 .buttons{
@@ -13,13 +13,43 @@
     justify-content: space-evenly;
 }
 
+.my-button:hover {
+  background-color: #001c55;
+  color: white;
+  border-radius: 0.5rem;
+}
+
+.my-button {
+  background-color: #a6e1fa;
+  color: #00072d;
+}
+
+.my-button{
+  /* background-color: white;
+  color: rgb(20, 184, 255); */
+  /* padding: 1rem 3rem; */
+  /* border-radius: 10rem; */
+  /* font-size: 1rem; */
+  /* cursor: pointer;
+  border: 2px solid rgb(20, 184, 255);
+  margin: 0.2rem;
+  font-size: clamp(0.8rem, 0.675rem + 0.5vw , 1.5rem);
+  padding: 0.6em 1.2em; */
+}
+
+/* .my-button:hover{
+  background-color: rgb(20, 184, 255);
+  color: white;
+  border: 2px solid white;
+} */
+
 .text{
     text-align: justify;
 }
 
-.rounded-pill{
+/* .rounded-pill{
     background-color: #FBFDD8;
-}
+} */
 
 .logo{
     height: 100%;
@@ -29,7 +59,7 @@
     display: flex;
     min-width: 320px;
     height: 70vh;
-    background-color: #03045e;
+    background-color: #001c55;
     justify-content: space-evenly;
     align-items: center;
 }
@@ -46,7 +76,7 @@
     display: flex;
     height: 10vh;
     width: 100%;
-    background-color: #4a525a;
+    background-color: #00072d;
     justify-content: space-evenly;
     align-items: center;
 }
@@ -61,11 +91,11 @@
     color: white;
 }
 
-.rounded-pill:hover{
+/* .rounded-pill:hover{
     background-color: #2196F3;
     color: white;
     border-radius: 0.5rem;
-}
+} */
 
 .fa-youtube:hover{
     color: red;
@@ -114,6 +144,9 @@
 @media (max-width:460px){
     .dragon{
         width: 95%;
+    }
+    .my-button{
+        padding: 3px 6px;
     }
 }
 
