@@ -54,7 +54,6 @@
 .hc-dim__card {
   position: relative;
   padding: 8px 8px 12px;
-  border-radius: 14px;
   border: 2px solid rgb(210, 210, 210);
   background: #fff;
   color: #1c1f2b;
@@ -66,8 +65,7 @@
   display: block;
   width: 100%;
   aspect-ratio: 1;
-  height: auto;
-  border-radius: 9px;
+  height: auto; 
   object-fit: cover;
 }
 
